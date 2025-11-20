@@ -1,0 +1,148 @@
+.footer {
+  background: #111;
+  color: #fff;
+  padding: 35px 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* top section */
+.topSection {
+  display: flex;
+  justify-content: space-between;
+  gap: 35px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.newsBox h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.newsBox p {
+  margin-bottom: 12px;
+  opacity: 0.85;
+}
+
+.inputWrap {
+  display: flex;
+  gap: 8px;
+}
+
+.inputWrap input {
+  padding: 10px;
+  width: 240px;
+  border: 1px solid #444;
+  background: #222;
+  color: #fff;
+}
+
+.inputWrap button {
+  padding: 10px 16px;
+  background: transparent;
+  border: 1px solid #fff;
+  cursor: pointer;
+}
+
+.inputWrap button:hover {
+  background: #fff;
+  color: #000;
+}
+
+.contactBox h4 {
+  margin-bottom: 6px;
+}
+
+.contactBox p {
+  margin: 2px 0;
+}
+
+.note {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+/* middle divider */
+.divider {
+  border: 0;
+  border-top: 1px solid #333;
+  margin: 25px 0;
+}
+
+/* bottom section */
+.bottomSection {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 35px;
+}
+
+.col h4 {
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+.col a {
+  display: block;
+  margin-bottom: 6px;
+  opacity: 0.8;
+  cursor: pointer;
+}
+
+.col a:hover {
+  opacity: 1;
+}
+
+/* socials */
+.socials {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+/* payment icons */
+.paymentIcons {
+  display: flex;
+  gap: 10px;
+}
+
+/* copyright */
+.copy {
+  text-align: center;
+  margin-top: 35px;
+  opacity: 0.7;
+  font-size: 14px;
+}
+
+/* signature */
+.signature {
+  text-align: right;
+  margin-top: 10px;
+  opacity: 0.8;
+}
+
+/* responsive */
+@media (max-width: 900px) {
+  .topSection,
+  .bottomSection {
+    flex-direction: column;
+  }
+
+  .inputWrap {
+    flex-direction: column;
+  }
+
+  .inputWrap input {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 25px 15px;
+  }
+
+  .col {
+    width: 100%;
+  }
+}

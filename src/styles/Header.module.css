@@ -1,0 +1,111 @@
+.header {
+  width: 100%;
+  border-bottom: 1px solid #d9d9d9;
+}
+
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  align-items: center;
+}
+
+.menuBtn {
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.brand {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.title {
+  font-size: 19px;
+  font-weight: 600;
+}
+
+/* icons */
+.actionIcons {
+  display: flex;
+  gap: 10px;
+}
+
+.actionIcons button {
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+/* nav */
+.nav {
+  display: none;
+  flex-direction: column;
+  gap: 14px;
+  text-align: center;
+  padding: 14px 0;
+  border-top: 1px solid #eee;
+}
+
+.nav a {
+  color: #333;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.open {
+  display: flex;
+}
+
+/* desktop */
+@media (min-width: 1024px) {
+  .menuBtn {
+    display: none;
+  }
+
+  .nav {
+    display: flex !important;
+    flex-direction: row;
+    justify-content: center;
+    border-top: 0;
+    gap: 32px;
+  }
+}
+
+/* hero */
+.hero {
+  padding: 40px 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.heroInner {
+  text-align: center;
+  margin: 0 auto;
+  max-width: 850px;
+}
+
+.heroInner h1 {
+  font-size: 28px;
+  margin-bottom: 6px;
+  letter-spacing: 1px;
+}
+
+.heroInner p {
+  color: #666;
+  font-size: 14px;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .hero {
+    padding: 55px 0;
+  }
+
+  .heroInner h1 {
+    font-size: 34px;
+  }
+}
